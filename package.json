@@ -24,7 +24,7 @@
     "lint-staged": "17.6.3",
     "oxfmt": "latest",
     "oxlint": "1.96.0",
-    "turbo": "2.11.13"
+    "turbo": "2.11.14"
   },
   "lint-staged": {
     "**/*.{ts,tsx,js,jsx,md,mdx,yml,json}": [
