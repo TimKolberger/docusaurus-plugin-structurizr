@@ -21,7 +21,7 @@
     "@changesets/cli": "2.31.1",
     "@dps/typescript-config": "workspace:*",
     "husky": "9.1.7",
-    "lint-staged": "17.6.3",
+    "lint-staged": "17.7.0",
     "oxfmt": "latest",
     "oxlint": "1.96.0",
     "turbo": "2.11.14"
